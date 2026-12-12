@@ -1,6 +1,8 @@
 ### Olá, eu sou o Kauã 👋
 
-Desenvolvedor Full Stack, com foco em PHP, Laravel e JavaScript. Atualmente me aprofundando em Python, automação, Machine Learning e IA aplicada. Formado em Técnico em Desenvolvimento de Sistemas pelo SENAI e cursando ADS no [Instituto Infnet](https://www.infnet.edu.br).
+Desenvolvedor Full Stack, com foco em PHP (Laravel), Python e Vue.js. Hoje desenvolvo integrações fiscais (SEFAZ e e-CAC) e automações na Affectum Grupo, como terceirizado.
+
+Como freelancer, fui responsável pelo backend do ProExtend e pelas integrações de IA do Prova Inteligente. Formado em Técnico em Desenvolvimento de Sistemas pelo SENAI e cursando ADS no [Instituto Infnet](https://www.infnet.edu.br).
 
 **Portfólio:** [rodrigueskaua.github.io/portfolio-site](https://rodrigueskaua.github.io/portfolio-site/)
 
@@ -43,13 +45,6 @@ App para macOS que transforma pastas de vídeos em uma biblioteca de cursos e tr
 **[WizardDocs](https://github.com/rodrigueskaua/wizarddocs)**
 Aplicação que permite consultar documentos PDF por meio de perguntas em linguagem natural. Utiliza RAG e busca semântica para gerar respostas com referências às páginas dos documentos, com suporte a modelos da OpenAI e do Gemini.
 `Python` `FastAPI` `RAG` `ChromaDB` `Vue`
-
----
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats-sigma-pink.vercel.app/api/top-langs/?username=rodrigueskaua&theme=dark&layout=compact&hide_border=true" />
-  <img height="165em" src="https://streak-stats.demolab.com?user=rodrigueskaua&theme=dark&hide_border=true" />
-</div>
 
 ---
 
