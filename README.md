@@ -2,7 +2,7 @@
 
 Desenvolvedor Full Stack, com foco em PHP (Laravel), Python e Vue.js. Hoje desenvolvo integrações fiscais (SEFAZ e e-CAC) e automações na Affectum Grupo, como terceirizado.
 
-Como freelancer, fui responsável pelo backend do ProExtend e pelas integrações de IA do Prova Inteligente. Formado em Técnico em Desenvolvimento de Sistemas pelo SENAI e cursando ADS no [Instituto Infnet](https://www.infnet.edu.br).
+Como freelancer, fui responsável pelo backend do ProExtend. Formado em Técnico em Desenvolvimento de Sistemas pelo SENAI e cursando ADS no [Instituto Infnet](https://www.infnet.edu.br).
 
 **Portfólio:** [rodrigueskaua.github.io/portfolio-site](https://rodrigueskaua.github.io/portfolio-site/)
 
