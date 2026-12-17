@@ -35,8 +35,8 @@ Como freelancer, fui responsável pelo backend do ProExtend. Formado em Técnico
 ### Projetos em destaque
 
 **[Laravel Route Sweep](https://github.com/rodrigueskaua/laravel-route-sweep)**
-Pacote para Laravel que visita todas as rotas GET da aplicação e mostra o tempo, as consultas e os N+1 de cada uma, no terminal ou num relatório HTML. Criei porque eu repetia essa checagem, rota por rota, em alguns projetos.
-`PHP` `Laravel` `Composer`
+Pacote Laravel criado para automatizar a verificação repetitiva de desempenho de rotas em projetos Laravel, que antes exigia conferir manualmente, rota por rota, o tempo de resposta e as consultas ao banco. Percorre todas as rotas GET da aplicação como o usuário escolhido e aponta rotas lentas, consultas repetidas (N+1) e erros 500, com o resultado no terminal e em relatório HTML.
+`PHP` `Laravel` `Composer` `PHPUnit`
 
 **[Pixima](https://github.com/rodrigueskaua/pixima)**
 Extensão para navegadores que escaneia uma página web e exibe todas as imagens encontradas em um único painel. Permite filtrar, selecionar, visualizar, converter imagens para PNG, JPG ou WebP, copiar links e baixar várias imagens em um único arquivo ZIP. Todo o processamento é feito localmente, sem enviar imagens para servidores externos.
