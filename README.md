@@ -35,9 +35,14 @@ Como freelancer, fui responsável pelo backend do ProExtend. Formado em Técnico
 ### Projetos em destaque
 
 **[dockion](https://github.com/rodrigueskaua/dockion)**
-Extensão para o VS Code que mostra os containers Docker na barra lateral, agrupados por projeto do Compose. Dá para iniciar, parar e reiniciar, abrir as portas no navegador e ver os logs sem sair do editor. Funciona com Docker Desktop, OrbStack e Colima.
+Extensão para o VS Code que mostra os containers Docker na barra lateral, agrupados por projeto do Compose. Dá para iniciar, parar e reiniciar, abrir as portas no navegador, ver logs, CPU e memória, volumes e imagens, e receber um aviso quando um container cai. Funciona com Docker Desktop, OrbStack e Colima.
 `TypeScript` `VS Code API` `Docker`
-[![Marketplace](https://vsmarketplacebadges.dev/version-short/rodrigueskaua.dockion.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=rodrigueskaua.dockion) [![Open VSX](https://img.shields.io/open-vsx/v/rodrigueskaua/dockion?style=flat-square&label=open%20vsx)](https://open-vsx.org/extension/rodrigueskaua/dockion) [![Downloads](https://img.shields.io/open-vsx/dt/rodrigueskaua/dockion?style=flat-square&label=downloads)](https://open-vsx.org/extension/rodrigueskaua/dockion)
+
+<a href="https://rodrigueskaua.github.io/dockion/pt-br/"><img src="https://raw.githubusercontent.com/rodrigueskaua/dockion/main/images/demo.gif" alt="dockion no VS Code: containers agrupados por projeto, com portas, logs, CPU e memória" width="640" /></a>
+
+[Página do projeto](https://rodrigueskaua.github.io/dockion/pt-br/) · [Instalar no VS Code](https://marketplace.visualstudio.com/items?itemName=rodrigueskaua.dockion) · [Open VSX](https://open-vsx.org/extension/rodrigueskaua/dockion)
+
+[![Marketplace](https://vsmarketplacebadges.dev/version-short/rodrigueskaua.dockion.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=rodrigueskaua.dockion) [![Open VSX](https://img.shields.io/open-vsx/v/rodrigueskaua/dockion?style=flat-square&label=open%20vsx)](https://open-vsx.org/extension/rodrigueskaua/dockion)
 
 **[Laravel Route Sweep](https://github.com/rodrigueskaua/laravel-route-sweep)**
 Pacote Laravel criado para automatizar a verificação repetitiva de desempenho de rotas em projetos Laravel, que antes exigia conferir manualmente, rota por rota, o tempo de resposta e as consultas ao banco. Percorre todas as rotas GET da aplicação como o usuário escolhido e aponta rotas lentas, consultas repetidas (N+1) e erros 500, com o resultado no terminal e em relatório HTML.
